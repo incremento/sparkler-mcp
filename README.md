@@ -2,7 +2,7 @@
 
 # Sparkler for your agent
 
-[Sparkler](https://withsparkler.com) makes presentation decks that the audience joins from their phones. You make the deck by asking the agent you already use: Claude, ChatGPT, Cursor, Claude Code, Codex or any other app that speaks MCP. Sparkler has no AI of its own. Your agent writes the slides; Sparkler checks them, renders them in one of its themes, hosts the talk on one link, runs the live room and sends the follow-up email afterwards.
+[Sparkler](https://withsparkler.com) makes slides that make the room ask how you did that: decks the audience joins from their phones, with more than twenty live formats (blind showdowns, live remixes, pricing auctions, guesses, votes, quizzes and question time). You make the deck by asking the agent you already use: Claude, ChatGPT, Cursor, Claude Code, Codex or any other app that speaks MCP. Your agent writes the slides; Sparkler checks them, suggests the strongest charts and live moments, renders them in one of thirteen themes and eight palettes or your own brand, hosts the talk on one link, runs the live room and sends the follow-up email afterwards.
 
 This repository holds Sparkler's listing and plugin files. Sparkler itself is a hosted service at `https://withsparkler.com/mcp`, so there is nothing here to install or run.
 
@@ -56,7 +56,8 @@ codex mcp login sparkler
 ## What to ask for
 
 - "Use Sparkler to make a 20-minute talk on onboarding new managers, for about 40 team leads. Open with a question for the room to guess, add a vote and a question time, and send me the preview link."
-- "Bring my PowerPoint into Sparkler and add three questions for the audience."
+- "Show me what Sparkler can do with a demo deck I can try with phones."
+- "Bring my PowerPoint into Sparkler and give it a Director's Cut."
 - "Make this deck in our brand colours from example.com, then publish it and give me the present link."
 - "How did yesterday's talk go? Show me the votes and the questions people asked."
 
@@ -68,9 +69,11 @@ codex mcp login sparkler
 |---|---|---|
 | `get_guide` | The guide to slide types, themes and audience features | No |
 | `whoami` | Which Sparkler account is connected, and its plan | No |
+| `demo_deck` | Makes a sample deck that shows what Sparkler does, with a link to try it with simulated phones | Adds a deck |
 | `create_deck` | Makes a new deck and returns a private preview link | Adds a deck |
 | `get_deck` | Lists your decks, or reads one | No |
 | `edit_deck` | Changes a deck: adds, replaces, moves or deletes slides, sets the theme | Yes, can remove slides |
+| `sparklerize` | Gives a deck a Director's Cut: a sharper theme and palette, and live moments in place of flat slides | Yes, changes slides |
 | `add_image` | Stores an image for slides, sent by your agent or fetched from a public link | Adds an image |
 | `preview` | Pictures of slides, so your agent can check how they look | No |
 | `preview_sheet` | The whole deck on one contact sheet | No |
