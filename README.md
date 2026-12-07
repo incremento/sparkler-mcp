@@ -2,7 +2,7 @@
 
 # Sparkler for your agent
 
-[Sparkler](https://withsparkler.com) makes slides that make the room ask how you did that: decks the audience joins from their phones, with more than twenty live formats (blind showdowns, live remixes, pricing auctions, guesses, votes, quizzes and question time). You make the deck by asking the agent you already use: Claude, ChatGPT, Cursor, Claude Code, Codex or any other app that speaks MCP. Your agent writes the slides; Sparkler checks them, suggests the strongest charts and live moments, renders them in one of thirteen themes and eight palettes or your own brand, hosts the talk on one link, runs the live room and sends the follow-up email afterwards.
+[Sparkler](https://withsparkler.com) makes slides that make the room ask how you did that: decks the audience joins from their phones, with more than twenty live formats (blind showdowns, live remixes, pricing auctions, guesses, votes, quizzes and question time). You make the deck by asking the agent you already use: Claude, ChatGPT, Cursor, Claude Code, Codex or any other app that speaks MCP. Your agent writes the slides; Sparkler checks them, suggests the strongest charts and live moments, renders them in one of thirteen themes and eight palettes or your own brand, lets you comment on any line or edit it in place in the studio, hosts the talk on one link, runs the live room and sends the follow-up email afterwards.
 
 This repository holds Sparkler's listing and plugin files. Sparkler itself is a hosted service at `https://withsparkler.com/mcp`, so there is nothing here to install or run.
 
@@ -77,6 +77,9 @@ codex mcp login sparkler
 | `add_image` | Stores an image for slides, sent by your agent or fetched from a public link | Adds an image |
 | `preview` | Pictures of slides, so your agent can check how they look | No |
 | `preview_sheet` | The whole deck on one contact sheet | No |
+| `choose_visual` | Suggests the chart form that shows a slide's data best, with the steps to reveal it | No |
+| `open_studio` | Opens the studio: a live preview where you comment on any line or edit it in place | No |
+| `get_comments` | Your comments and edits from the studio, for your agent to act on | Marks comments resolved |
 | `upload_theme` | Saves your own theme, or makes one from a brand's website | Yes, can replace or remove a theme |
 | `start_import` | Starts bringing in a PowerPoint file or a Google Slides link | Adds an import |
 | `get_import` | Reads an import's slides, text and pictures, for your agent to rebuild | No |
